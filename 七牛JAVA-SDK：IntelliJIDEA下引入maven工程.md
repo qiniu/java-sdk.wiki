@@ -37,7 +37,7 @@
 
 </project>
 ```
-- maven导入完成后，打开一下Project中External Libraries文件夹，可以看到4个.jar已经导入，就是成功了
+- maven导入完成后，打开一下Project中External Libraries文件夹，可以看到4个.jar已经导入，就是成功了<br>
 注意：如果您只成功导入了3个，请参考文章最后
 ![image](https://user-images.githubusercontent.com/10209135/88171480-f733b600-cc51-11ea-8607-6875b40c9471.png)
 - 现在使用一个demo测试下上传效果，demo链接：https://github.com/qiniu/java-sdk/blob/master/examples/upload.java
@@ -72,8 +72,8 @@ Caused by: java.lang.ClassNotFoundException: okio.BufferedSource
 	at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
 	... 12 more
 ```
-可以检查一下Project中External Libraries文件夹下，是否缺少了okio的jar包
-如果是，将下面这段加入到pom.xml中，Import Changes下，再尝试
+可以检查一下Project中External Libraries文件夹下，是否缺少了okio的jar包<br>
+如果是，将下面这段加入到pom.xml中，Import Changes下，再尝试<br>
 ```
         <dependency>
             <groupId>com.squareup.okio</groupId>
