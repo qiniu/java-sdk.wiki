@@ -37,3 +37,18 @@
 
 </project>
 ```
+- maven导入完成后，打开一下Project中External Libraries文件夹，可以看到三个.jar已经导入，就是成功了
+![image](https://user-images.githubusercontent.com/10209135/88151298-1a9c3800-cc35-11ea-834c-ac79f39a3645.png)
+- 现在使用一个demo测试下上传效果，demo链接：https://github.com/qiniu/java-sdk/blob/master/examples/upload.java
+- 在src/main/java目录下创建一份文件UploadDemo.java，并将上面链接代码复制粘贴进文件中<br>
+同时修改ACCESS_KEY、SECRET_KEY、bucketname、key、FilePath等参数<br>
+其中ACCESS_KEY、SECRET_KEY可以从https://portal.qiniu.com/user/key 获取<br>
+bucketname是空间名，若无需要创建<br>
+key是上传后的文件名<br>
+FilePath是本地文件路径<br>
+![image](https://user-images.githubusercontent.com/10209135/88155722-08bd9380-cc3b-11ea-8ec5-9c19fe47215c.png)
+- 
+
+后续
+- 有ISSUE（https://github.com/qiniu/java-sdk/issues/460 ）提到，7.2.25无法在IDEA中引用，实际上是可以的
+- 如果上面文章有问题，欢迎提ISSUE反馈，或者提七牛工单反馈 https://support.qiniu.com/tickets/new
