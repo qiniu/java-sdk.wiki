@@ -1,0 +1,10 @@
+本文目标
+- 介绍如何在intelliJIDEA中引入maven工程，将七牛JAVA-SDK导入进来
+- 测试一个上传demo示例
+
+操作步骤
+- 打开intelliJDEA，点击Create New Project
+![image](https://user-images.githubusercontent.com/10209135/88133334-5ecb1080-cc14-11ea-890a-61d12c3e933d.png)
+- 选择Maven，选择JDK版本（推荐1.8），点击Next
+![image](https://user-images.githubusercontent.com/10209135/88133408-920d9f80-cc14-11ea-83f3-383b6e0e585d.png)
+- TODO
