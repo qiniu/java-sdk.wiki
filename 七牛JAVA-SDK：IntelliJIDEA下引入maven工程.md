@@ -38,7 +38,7 @@
 </project>
 ```
 - maven导入完成后，打开一下Project中External Libraries文件夹，可以看到4个.jar已经导入，就是成功了
-![image](https://user-images.githubusercontent.com/10209135/88171480-f733b600-cc51-11ea-8607-6875b40c9471.png)
+![image](https://user-images.githubusercontent.com/10209135/88248772-dfe9dc80-ccd4-11ea-9d43-3a8781d2f553.png)
 - 现在使用一个demo测试下上传效果，demo链接：https://github.com/qiniu/java-sdk/blob/master/examples/upload.java<br>
 在src/main/java目录下创建一份文件UploadDemo.java，并将上面链接代码复制粘贴进文件中<br>
 同时修改ACCESS_KEY、SECRET_KEY、bucketname、key、FilePath等参数<br>
